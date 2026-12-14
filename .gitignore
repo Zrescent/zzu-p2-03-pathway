@@ -1,0 +1,4 @@
+# Generated files excluded from the repository
+__pycache__/
+*.pyc
+*.pyo
